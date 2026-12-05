@@ -1,0 +1,13 @@
+# Real credential files (keep the *.example.ini templates)
+*.ini
+!*.example.ini
+
+# Runtime
+logs/*
+!logs/.gitkeep
+__pycache__/
+*.py[cod]
+*.lock
+.venv/
+venv/
+.env

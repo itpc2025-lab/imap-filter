@@ -1,0 +1,10 @@
+[Unit]
+Description=Run IMAP mail filter every 3 minutes
+
+[Timer]
+OnBootSec=60
+OnUnitActiveSec=180
+AccuracySec=10
+
+[Install]
+WantedBy=timers.target

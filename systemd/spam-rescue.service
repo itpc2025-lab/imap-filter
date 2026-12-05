@@ -1,0 +1,10 @@
+[Unit]
+Description=Move provider-junked technical mail back to INBOX
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=YOUR_USERNAME
+WorkingDirectory=/opt/imap-filter
+ExecStart=/usr/bin/python3 /opt/imap-filter/spam_rescue.py

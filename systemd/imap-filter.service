@@ -1,0 +1,10 @@
+[Unit]
+Description=IMAP mail filter
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=YOUR_USERNAME
+WorkingDirectory=/opt/imap-filter
+ExecStart=/usr/bin/python3 /opt/imap-filter/imap_filter.py

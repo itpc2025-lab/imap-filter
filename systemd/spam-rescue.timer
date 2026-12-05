@@ -1,0 +1,10 @@
+[Unit]
+Description=Run spam rescue every 5 minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=300
+Unit=spam-rescue.service
+
+[Install]
+WantedBy=timers.target

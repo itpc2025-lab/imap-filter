@@ -1,0 +1,2 @@
+# Exchange / brokerage aliases — move to folder EXCHANGE (match on To).
+exchange@example.com

@@ -1,0 +1,2 @@
+# NAS / device alert senders — move to folder NAS (match on From).
+nas-alerts@example.com

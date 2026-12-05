@@ -1,0 +1,3 @@
+# Promotional aliases — move to folder Spam (match on To).
+offers@example.com
+spam-alias@example.org

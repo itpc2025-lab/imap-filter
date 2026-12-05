@@ -1,0 +1,3 @@
+# Recipient addresses (To/Cc/Bcc) that trigger a silent copy to account2 copy_to.
+shared@example.com
+family@example.org

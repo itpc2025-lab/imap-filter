@@ -1,0 +1,5 @@
+# Misaddressed mail: forward, then delete the original (INBOX and Spam).
+# Format: source_address  destination_address
+# The two addresses may also be separated by '->'.
+old-school@example.org    school@example.com
+old-library@example.org   library@example.com

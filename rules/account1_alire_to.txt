@@ -1,0 +1,3 @@
+# Dedicated reading aliases — move to folder ALIRE (match on To).
+reading@example.com
+digest@example.com

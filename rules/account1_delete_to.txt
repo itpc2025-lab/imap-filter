@@ -1,0 +1,3 @@
+# Obsolete aliases — permanently delete (INBOX and Spam, match on To).
+obsolete-alias@example.com
+old-info@example.org

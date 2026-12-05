@@ -1,0 +1,4 @@
+# NAS / device alert subjects — move to folder NAS (substring match on Subject).
+NAS notification
+Storage warning
+Backup completed

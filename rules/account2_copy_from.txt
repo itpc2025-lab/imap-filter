@@ -1,0 +1,2 @@
+# Senders whose mail is silently copied to account2 copy_to (match on From).
+relative@example.com

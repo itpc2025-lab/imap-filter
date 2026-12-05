@@ -1,0 +1,4 @@
+# Promotional senders — move to folder Spam (match on From).
+# A bare domain matches any From containing that domain.
+promotions.example.com
+ads@example.org

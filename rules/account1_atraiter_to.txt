@@ -1,0 +1,3 @@
+# Invoice / billing aliases — move to folder ATRAITER (match on To).
+invoices@example.com
+bills@example.com

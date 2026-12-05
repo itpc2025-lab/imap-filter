@@ -1,0 +1,5 @@
+# Newsletters — move to folder ALIRE (match on From).
+# One address or domain per line. Lines starting with # are ignored.
+newsletter@example.com
+weekly@example.org
+news.example.com

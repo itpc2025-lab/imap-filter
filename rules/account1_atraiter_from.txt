@@ -1,0 +1,3 @@
+# Invoice senders — move to folder ATRAITER (match on From).
+billing@example.com
+invoices@example.org

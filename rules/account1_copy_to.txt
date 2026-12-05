@@ -1,0 +1,4 @@
+# Aliases whose incoming mail is silently copied to account1 copy_to.
+# The original message stays in place and is marked seen after a successful copy.
+project-alias@example.com
+list-alias@example.com
